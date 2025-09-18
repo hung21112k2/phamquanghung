@@ -1,0 +1,10 @@
+* { box-sizing: border-box; }
+html, body, #app { height: 100%; }
+body {
+  margin: 0;
+  font-family: system-ui, Arial, sans-serif;
+  background: linear-gradient(135deg, #17a2ff 0%, #7ee8fa 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
